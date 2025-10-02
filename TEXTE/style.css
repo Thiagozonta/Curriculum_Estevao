@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Trebuchet MS', sans-serif;
+  height: 100vh;
+  background: linear-gradient(to bottom, #000000, #034694);
+  color: white;
+}
+#container{
+    width: 750px;
+    margin: 0;
+}
+
+
+a {
+  text-decoration: none;
+  color: #034694;
+  transition: 0.3s;
+  
+}
+
+a:hover {
+  color: #ffffff;
+}
+
+/* TOPO / MENU */
+header {
+  height: 100px;
+  display: flex;
+  align-items: center;
+  margin-left: 300px;
+  padding: 0 500px;
+  
+}
+
+header ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+header ul li a {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* SEÇÃO PRINCIPAL */
+.principal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 40px;
+  right: 300px;
+}
+
+.principal img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #034694;
+  margin-bottom: 20px;
+}
+
+.principal h1 {
+  color: white;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.principal h2 {
+  color: #1affba;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+/* DESCRIÇÃO */
+.descricao {
+  max-width: 800px;
+  padding: 0 25px;
+  font-size: 16px;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-weight: 600px;
+  line-height: 1.8;
+  color: #dcdcdc;
+  margin-left: 40px;
+  ;
+}
+
+
+.sobre {
+  justify-content: center;
+ display: flex;
+
+}
+.sobre img{
+ width: 250px;
+  height: 200px;
+  padding: 1x;
+  margin-left: 800px;
+  margin-top: -350px;
+ border: solid #7275f1;
+ border-radius: 5%;
+ margin: 0 100px;
+ 
+}
+
+    
+    
+
